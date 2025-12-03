@@ -1,0 +1,5 @@
+Charmander 25 9 3
+Squirtle 28 7 4
+Bulbasaur 26 8 3
+Pikachu 22 10 2
+Eevee 24 8 3
